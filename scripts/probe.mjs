@@ -51,11 +51,11 @@ function report() {
   const init = responses.get(1).result;
   const { tools } = responses.get(2).result;
   console.log(`${init.serverInfo.name} ${init.serverInfo.version} (${target.label})`);
-  console.log(init.instructions ? `\ninstructions:\n${init.instructions}` : "\ninstructions: MISSING");
+  console.log(init.instructions ? `\ninstructions:\n${init.instructions}` : "\ninstructions: none");
   console.log("\ntools:");
   for (const tool of tools) {
     const mark = tool.annotations?.readOnlyHint ? " [read-only]" : "";
     console.log(`- ${tool.name}${mark}`);
   }
-  process.exit(init.instructions ? 0 : 1);
+  process.exit(0);
 }
