@@ -3,6 +3,7 @@
 [![npm](https://img.shields.io/npm/v/pls-touch-grass-mcp)](https://www.npmjs.com/package/pls-touch-grass-mcp)
 [![ci](https://github.com/Rinava/pls-touch-grass-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Rinava/pls-touch-grass-mcp/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![glama](https://glama.ai/mcp/servers/Rinava/pls-touch-grass-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Rinava/pls-touch-grass-mcp)
 
 An MCP server that knows how long it's been since you touched grass, and won't shut up about it.
 
