@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Rinava/pls-touch-grass-mcp/main/assets/logo.svg" alt="" width="96" height="96" align="right">
+
 # pls-touch-grass-mcp
 
 [![npm](https://img.shields.io/npm/v/pls-touch-grass-mcp)](https://www.npmjs.com/package/pls-touch-grass-mcp)
