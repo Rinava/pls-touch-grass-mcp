@@ -6,6 +6,13 @@
     "url": "https://github.com/Rinava/pls-touch-grass-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Rinava/pls-touch-grass-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "version": "0.3.1",
   "packages": [
     {
