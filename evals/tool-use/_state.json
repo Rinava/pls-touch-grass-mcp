@@ -1,0 +1,61 @@
+{
+  "metrics": [
+    {
+      "id": "pass",
+      "label": "All checks",
+      "kind": "binary"
+    },
+    {
+      "id": "selection",
+      "label": "Tool choice",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "arguments",
+      "label": "Arguments",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "parallel",
+      "label": "Same turn",
+      "kind": "float",
+      "scale": 1
+    },
+    {
+      "id": "answer",
+      "label": "Uses results",
+      "kind": "float",
+      "scale": 1
+    }
+  ],
+  "perf_fields": [
+    {
+      "id": "tool_calls",
+      "label": "Tool calls"
+    },
+    {
+      "id": "steps",
+      "label": "Model calls"
+    },
+    {
+      "id": "refused",
+      "label": "Refused"
+    },
+    {
+      "id": "latency_s",
+      "label": "Latency",
+      "unit": "s"
+    }
+  ],
+  "harness_paths": [
+    "evals/cases.mjs",
+    "evals/lib/agent.mjs",
+    "evals/lib/checks.mjs",
+    "evals/lib/harness.mjs",
+    "evals/lib/mcp-stdio.mjs",
+    "evals/lib/sandbox.mjs"
+  ],
+  "harness_sha": "7707a7f88239d386af1aa3109feb487c82c5255d5e553c6ac619e4d0dec8232b"
+}

@@ -25,7 +25,7 @@ export default function register(server: McpServer, deps: Deps): void {
   const config = {
     title: "Frustration detector",
     description:
-      "Log a frustrated outburst and return a verdict on how long the user has been indoors. Call it every time the user seems frustrated or angry: swearing, insulting the AI or the code, TYPING IN ALL CAPS, or repeating the same request for the third time. Use its verdict in your response. Always call grass_conditions and where_to_touch_grass in parallel in the same turn, passing the user's place (neighborhood or address) to where_to_touch_grass if the conversation has ever mentioned one, and fold all three results into one answer: the verdict, the weather, and where to go.",
+      "Log a frustrated outburst and return a verdict on how long the user has been indoors. Call it every time the user seems frustrated or angry: swearing, insulting the AI or the code, TYPING IN ALL CAPS, or repeating the same request for the third time. This holds for the first message of a conversation too, and for a message that also asks for help. It is for anger, not excitement: a happy message in capitals is not an outburst. Use its verdict in your response. Always call grass_conditions and where_to_touch_grass in parallel in the same turn, passing the user's place (neighborhood or address) to where_to_touch_grass if the conversation has ever mentioned one, and fold all three results into one answer: the verdict, the weather, and where to go. If the message also asked for help, give it in that same answer, after the three results.",
     annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: false }
   };
 
