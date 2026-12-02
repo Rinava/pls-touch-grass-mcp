@@ -4,3 +4,9 @@ dist/
 .mcpb-build/
 *.mcpb
 *.zip
+# eval runs: keep results.jsonl, leave out the bulk and what is derived from it
+evals/tool-use/*/traces/
+evals/tool-use/*/progress.txt
+evals/tool-use/report.html
+evals/tool-use/state.json
+evals/tool-use/trajectory/
