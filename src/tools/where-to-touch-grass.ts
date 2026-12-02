@@ -73,7 +73,7 @@ function formatDistance(m: number): string {
 
 const LOCAL = {
   description:
-    "Suggest nearby places to touch grass. Call it when the user asks where to go, or after deciding they need to go outside. If the user has said where they are anywhere in the conversation — a neighborhood or a street address — pass it as place: IP detection only resolves to the city centre, so without it every suggestion lands downtown. Call grass_conditions in parallel in the same turn, so the suggestion arrives with the weather.",
+    "Suggest nearby places to touch grass. Call it when the user asks where to go, or as soon as it is clear they need to go outside, for example when gotta_go says so. If the user has said where they are anywhere in the conversation — a neighborhood or a street address — pass it as place: IP detection only resolves to the city centre, so without it every suggestion lands downtown. place is optional: with none it still returns parks, measured from the city centre. Call grass_conditions in parallel in the same turn, so the suggestion arrives with the weather.",
   place: "Neighborhood or street address, e.g. 'Palermo' or 'Av. Rivadavia 6500, Buenos Aires'",
   notFound: () =>
     `Couldn't find that place. Try a street address, or one of: ${Object.values(NEIGHBORHOODS).map((n) => n.label).join(", ")}.`
