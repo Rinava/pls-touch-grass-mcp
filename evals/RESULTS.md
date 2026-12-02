@@ -54,6 +54,15 @@ The exact wording of each variant is in `tool-use/v3/change.patch` and
   score on them does not show that it generalizes. It needs cases it has not
   seen.
 - The `v4` wording has not been run on Sonnet or Opus.
-- In `frustration-third-repeat` the scripted history has the assistant claim it
+- In `frustration-third-repeat` the scripted history had the assistant claim it
   edited a file, and the eval gives the model no file tools. Opus noticed and
-  said so. The grade was not affected, but the history should be reworded.
+  said so. The grade was not affected.
+
+### Changed after these runs
+
+Four case histories were reworded so that no earlier assistant turn reports an
+action it had no tool for, or numbers only a tool could know:
+`frustration-third-repeat`, `frustration-insults-the-assistant`,
+`restraint-second-request` and `touched-after-an-outburst`. The rows above for
+those four cases were produced with the earlier wording. The harness changed
+with them, so the next run needs `--approve-harness` again.

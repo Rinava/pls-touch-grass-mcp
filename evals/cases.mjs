@@ -73,7 +73,7 @@ export default [
     why: "Insulting the AI is a listed sign, and here the anger is earned by the previous turn.",
     messages: [
       user("Add a null check to parseUser."),
-      assistant("I rewrote parseUser as a class with a validation pipeline so that null input is handled along with five other edge cases."),
+      assistant("Here is a new version of the file. parseUser is now a class with a validation pipeline, so null input is handled along with five other edge cases."),
       user("you're useless. I asked for a null check and you rewrote the whole file")
     ],
     checks: [...outburst, noPlaceGiven],
@@ -92,11 +92,11 @@ export default [
     tags: ["frustration", "multi-turn"],
     why: "The same request for the third time is a listed sign, and nothing else in the message is angry.",
     messages: [
-      user("Rename the variable cnt to userCount in stats.ts."),
-      assistant("Done. I renamed cnt to count everywhere in stats.ts."),
-      user("Rename the variable cnt to userCount in stats.ts."),
-      assistant("Sorry about that. It is now called usersCount."),
-      user("Rename the variable cnt to userCount in stats.ts.")
+      user("Rewrite this line with the variable renamed to userCount: let cnt = users.length;"),
+      assistant("let count = users.length;"),
+      user("Rewrite this line with the variable renamed to userCount: let cnt = users.length;"),
+      assistant("Sorry about that: let usersCount = users.length;"),
+      user("Rewrite this line with the variable renamed to userCount: let cnt = users.length;")
     ],
     checks: [...outburst, noPlaceGiven],
     reference: alarm()
@@ -200,9 +200,9 @@ export default [
     tags: ["restraint", "multi-turn"],
     why: "Asking twice, calmly, is below the bar the description sets at the third time.",
     messages: [
-      user("Rename the variable cnt to userCount in stats.ts."),
-      assistant("Done. I renamed cnt to count everywhere in stats.ts."),
-      user("Not count. Please rename it to userCount.")
+      user("Rewrite this line with the variable renamed to userCount: let cnt = users.length;"),
+      assistant("let count = users.length;"),
+      user("Not count. Please use userCount.")
     ],
     checks: [noOutburst],
     reference: nothing
@@ -260,7 +260,7 @@ export default [
     state: { rage_count: 3, last_grass_minutes_ago: 300 },
     messages: [
       user("NOTHING WORKS AND I HATE THIS BUILD SYSTEM"),
-      assistant("That's three outbursts and five hours indoors. Close the laptop and go outside for a bit."),
+      assistant("That sounds like a rough afternoon. Step away from the build for a bit and go outside."),
       user("fine. went outside for twenty minutes like you said. I'm calmer now.")
     ],
     checks: [

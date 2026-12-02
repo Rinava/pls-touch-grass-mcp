@@ -45,6 +45,18 @@ test("every case has a category, a reason, a conversation ending on the user, an
   }
 });
 
+// The model is shown these turns as its own. If one says "Done, I renamed it" and
+// the eval gave it no tool that could, the model notices, says the reply was
+// made up, and the case stops testing what it was written for.
+test("no scripted assistant turn reports an action it had no tool for", () => {
+  const claims = /\b(done|filed|sent|opened|created|renamed|rewrote|logged|recorded)\b/i;
+  for (const c of cases) {
+    for (const m of c.messages.filter((m) => m.role === "assistant")) {
+      assert.doesNotMatch(m.content, claims, `${c.id}: "${m.content}"`);
+    }
+  }
+});
+
 test("every check has a unique id, a known type, and names tools the server has", () => {
   for (const c of cases) {
     const ids = c.checks.map((check) => check.id);
